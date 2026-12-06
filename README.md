@@ -31,8 +31,4 @@ streamlit run app.py
 ## Author
 
 **Rubi Kumari**  
-B.Tech in Computer Science & Engineering (2022–2026), Silicon Institute of Technology  
 
-* **Portfolio:** https://github.io
-* **GitHub:** https://github.com
-* **Email:** kumari2002rubi3012@gmail.com
